@@ -69,3 +69,5 @@ If fastboot/Orange State is broken after flashing F.12:
 🎉 You're now running **RisingOS 6.2 (Android 15)**!
 
 ---
+
+[**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Optional-stuff)
