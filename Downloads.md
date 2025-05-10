@@ -8,4 +8,4 @@
 - [NikGapps (optional)](https://sourceforge.net/projects/nikgapps/files/Releases/Android-15/27-Jan-2025/)
 - [Magisk (optional)](https://github.com/topjohnwu/Magisk)
 
-[**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Install)
+[**<< Previous**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Dependencies) [**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Install)
