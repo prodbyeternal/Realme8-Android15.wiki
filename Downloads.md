@@ -7,3 +7,5 @@
 - [Custom recovery (TWRP, OrangeFox, PBRP, SHRP)](https://realme8.dry.nl.eu.org/Recoveries)
 - [NikGapps (optional)](https://sourceforge.net/projects/nikgapps/files/Releases/Android-15/27-Jan-2025/)
 - [Magisk (optional)](https://github.com/topjohnwu/Magisk)
+
+[**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Install)
