@@ -70,4 +70,4 @@ If fastboot/Orange State is broken after flashing F.12:
 
 ---
 
-[**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Optional-stuff)
+[**<< Previous**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Downloads) [**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Optional-stuff)
