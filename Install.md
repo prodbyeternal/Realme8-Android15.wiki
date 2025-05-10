@@ -22,7 +22,7 @@
 
 If fastboot/Orange State is broken after flashing F.12:
 
-1. Use the **LK Patcher** tool from the description.
+1. Use the **LK Patcher** tool from the Downloads section.
 2. Patch the `lk.img` and reflash via:
    - SP Flash Tool or
    - MTK Client (`py mtk da` or similar)
