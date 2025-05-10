@@ -1,7 +1,7 @@
 - [MTK Client](https://github.com/bkerler/mtkclient)
 - [SP Flash Tool](https://spflashtool.com/download/)
 - [F.12 RealmeUI 4 firmware](https://drive.google.com/file/d/1g2SnLc5ArRf9qtLfNcQ7CCBvVwORBU53/view)
-- RisingOS 6.2 ROM (soon)
+- [RisingOS 6.2 ROM](https://drive.google.com/file/d/1cIKBqpnS9s5mB5uLKDmJwJ9Nk4RRN1Vx/view)
 - [LK Patcher](https://lkpatcher.r0rt1z2.com/)
 - [ADB + Fastboot](https://androiddatahost.com/uq6us)
 - [Custom recovery (TWRP, OrangeFox, PBRP, SHRP)](https://realme8.dry.nl.eu.org/Recoveries)
