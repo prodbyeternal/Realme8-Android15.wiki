@@ -1,9 +1,11 @@
 ## ✅ What you will need.
 
 - MTK Client (Linked in Downloads) (Requires Python, install requirements by pip from inside the MTK client folder)
-``bash
+
+```bash
 py -m pip -r install requirements.txt
-``
+```
+
 - SP Flash Tool (Linked in Downloads)
 - F.12 RealmeUI 4 firmware (Linked in Downloads)
 - RisingOS 6.2 ROM (Linked in Downloads)
