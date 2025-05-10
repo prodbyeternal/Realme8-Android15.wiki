@@ -6,7 +6,7 @@
 
 This guide will guide you step by step on how to install Android 15 on your Realme 8.
 The ROM this wiki uses is RisingOS 6.2 but there will be more in the future!
-Big ups to the [Realme 8 AOSP Group on TG](https://t.me/Realme8AOSPGroup).
+Big ups to the [Realme 8 AOSP Group on TG](https://t.me/Realme8AOSPGroup) for all the files.
 
 Installing ROM's on the Realme 8 is different, some ROM's require different firmware versions of RealmeUI to function.
 To install Android 15 we have to sling back to RUI4 in order to install it and switch around between Rising's Recovery image and a
