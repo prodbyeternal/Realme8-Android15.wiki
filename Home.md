@@ -20,3 +20,5 @@ If you have a unlocked bootloader, you can go ahead and [**start**](https://gith
 - RisingOS
 - [MTK Client](https://github.com/bkerler/mtkclient)
 - [NikGapps](https://nikgapps.com)
+
+[**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Dependencies)
