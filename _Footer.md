@@ -1,0 +1,1 @@
+Realme8-Android15 guide made by eternal, 2025. - v.1
