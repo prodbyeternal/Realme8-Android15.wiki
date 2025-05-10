@@ -47,3 +47,4 @@ You are now running **Android 15 (RisingOS 6.2)** on your Realme 8.
 Enjoy GApps, Magisk, custom recovery, and the latest Android features! 🎉
 
 ---
+[**<< Previous**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Install)
