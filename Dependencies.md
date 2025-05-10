@@ -14,3 +14,5 @@ py -m pip -r install requirements.txt
 - Custom recovery (TWRP, OrangeFox, PBRP, SHRP) (Linked in Downloads)
 - NikGapps (optional) (Linked in Downloads)
 - Magisk (optional) (Linked in Downloads)
+
+[**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Downloads)
