@@ -15,4 +15,4 @@ py -m pip -r install requirements.txt
 - NikGapps (optional) (Linked in Downloads)
 - Magisk (optional) (Linked in Downloads)
 
-[**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Downloads)
+[**<< Previous**](https://github.com/prodbyeternal/Realme8-Android15/wiki) [**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Downloads)
