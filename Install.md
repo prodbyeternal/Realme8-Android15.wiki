@@ -1,7 +1,7 @@
 ### 1. Flash F.12 RUI4 Firmware with SP Flash Tool
 
 1. **Extract** the F.12 firmware package.
-2. Open **SP Flash Tool** and load the **`scatter.txt`** file.
+2. Open **SP Flash Tool** and load the **`MT6785_Android_scatter.txt`** file.
 3. Prepare MTK Client:
    ```bash
    py mtk payload
