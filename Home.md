@@ -1,6 +1,7 @@
 # Welcome to the Realme8-Android15 wiki!
 
-> [!WARNING] **Disclaimer**: This guide assumes your **bootloader is already unlocked**.  
+> [!WARNING] 
+> This guide assumes your **bootloader is already unlocked**.  
 > If not, follow the official [Realme 8 Megaguide by driedpampas](https://github.com/driedpampas/realme-8-megaguide) before proceeding.  
 
 This guide will guide you step by step on how to install Android 15 on your Realme 8.
