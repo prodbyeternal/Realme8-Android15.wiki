@@ -7,5 +7,6 @@
 - [Custom recovery (TWRP, OrangeFox, PBRP, SHRP)](https://realme8.dry.nl.eu.org/Recoveries)
 - [NikGapps (optional)](https://sourceforge.net/projects/nikgapps/files/Releases/Android-15/27-Jan-2025/)
 - [Magisk (optional)](https://github.com/topjohnwu/Magisk)
+- [Another ROM list for nashc](https://github.com/Realme-Nashc-Mtk/nashc_releases)
 
 [**<< Previous**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Dependencies) [**Next >>**](https://github.com/prodbyeternal/Realme8-Android15/wiki/Install)
