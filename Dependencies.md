@@ -8,7 +8,7 @@ py -m pip -r install requirements.txt
 
 - SP Flash Tool (Linked in Downloads)
 - F.12 RealmeUI 4 firmware (Linked in Downloads)
-- RisingOS 6.2 ROM (Linked in Downloads)
+- RisingOS 6.2 ROM or Any A15 ROM (Linked in Downloads)
 - LK Patcher (Linked in Downloads)
 - ADB + Fastboot (Linked in Downloads)
 - Custom recovery (TWRP, OrangeFox, PBRP, SHRP) (Linked in Downloads)
