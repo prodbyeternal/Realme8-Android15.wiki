@@ -77,7 +77,5 @@ If everything was done correctly, you should now pass:
 
 For both legacy and new response formats.
 
-> [!CAUTION] ⚠️ Important Note
-
-> Avoid checking Play Integrity too often.  
-> Only do it when absolutely necessary. Too many checks can make Google suspicious and may cause your device to start failing integrity even if it was previously passing.
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
