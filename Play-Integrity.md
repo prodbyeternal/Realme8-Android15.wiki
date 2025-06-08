@@ -49,7 +49,7 @@ Once all components are installed, reboot your phone to apply the changes.
 2. Turn off the option “Spoof SDK version to Play Store”.
 3. Tap Fetch pif.json to retrieve the config file.
 
-🔴 if it's not available for you to use [PlayIntegrityFork](https://github.com/osm0sis/PlayIntegrityFork/)
+🔴 This isn't available while using [PlayIntegrityFork](https://github.com/osm0sis/PlayIntegrityFork/)
 
 ---
 
