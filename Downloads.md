@@ -3,7 +3,7 @@
 - [F.12 RealmeUI 4 firmware](https://drive.google.com/file/d/1g2SnLc5ArRf9qtLfNcQ7CCBvVwORBU53/view)
 - [RisingOS 6.2 ROM](https://drive.google.com/file/d/1cIKBqpnS9s5mB5uLKDmJwJ9Nk4RRN1Vx/view)
 - [LK Patcher](https://lkpatcher.r0rt1z2.com/)
-- [ADB + Fastboot](https://androiddatahost.com/uq6us)
+- [ADB + Fastboot](https://developer.android.com/tools/releases/platform-tools)
 - [Custom recovery (TWRP, OrangeFox, PBRP, SHRP)](https://realme8.dry.nl.eu.org/Recoveries)
 - [NikGapps (optional)](https://sourceforge.net/projects/nikgapps/files/Releases/Android-15/27-Jan-2025/)
 - [Magisk (optional)](https://github.com/topjohnwu/Magisk)
