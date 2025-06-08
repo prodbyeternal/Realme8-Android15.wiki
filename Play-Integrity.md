@@ -1,16 +1,16 @@
-🛡️ How to Pass Strong Integrity on Android (Step-by-Step Guide) (by Toffbeifong on Telegram)
+# How to Pass Strong Integrity on Android (Step-by-Step Guide) (by Toffbeifong on Telegram)
 
 This page will help you successfully pass Basic, Device, and Strong Integrity checks in both Legacy and New Play Integrity responses. Make sure to follow each step carefully.
 
 ---
 
-🔧 Step 1: Remove Old Modules
+# 🔧 Step 1: Remove Old Modules
 
 Before starting, remove any previously installed modules related to Play Integrity Fix to avoid conflicts.
 
 ---
 
-📥 Step 2: Download Required Components
+# 📥 Step 2: Download Required Components
 
 Download the following tools and modules:
 
@@ -28,7 +28,7 @@ Download the following tools and modules:
 
 ---
 
-⚙️ Step 3: (Optional) Install KSU Web UI
+# ⚙️ Step 3: (Optional) Install KSU Web UI
 
 Only if you're using Magisk, install one of the following:
 
@@ -37,13 +37,13 @@ Only if you're using Magisk, install one of the following:
 
 ---
 
-🔄 Step 4: Reboot Your Device
+# 🔄 Step 4: Reboot Your Device
 
 Once all components are installed, reboot your phone to apply the changes.
 
 ---
 
-🛠️ Step 5: Configure PlayIntegrityFix
+# 🛠️ Step 5: Configure PlayIntegrityFix
 
 1. Open PlayIntegrityFix.
 2. Turn off the option “Spoof SDK version to Play Store”.
@@ -53,7 +53,7 @@ Once all components are installed, reboot your phone to apply the changes.
 
 ---
 
-🧩 Step 6: Configure TrickyStore
+# 🧩 Step 6: Configure TrickyStore
 
 1. Open TrickyStore.
 2. Tap the Action button (bottom right).
@@ -64,7 +64,7 @@ Once all components are installed, reboot your phone to apply the changes.
 
 ---
 
-📅 Step 7: Set Security Patch Date
+# 📅 Step 7: Set Security Patch Date
 
 1. Tap the menu again.
 2. Select Set Security Patch.
@@ -73,13 +73,15 @@ Once all components are installed, reboot your phone to apply the changes.
 
 ---
 
-🚫 Step 8: Disable ROM Spoofing (Important)
+# 🚫 Step 8: Disable ROM Spoofing (Important)
 
 If you're using a custom ROM, make sure to disable any ROM/GMS spoofing options, as they can interfere with the Play Integrity results.
 
+(eternal's note) I'm using YAAP 15, and it has its spoofing option (so I heard), but using this method everything worked just fine!
+
 ---
 
-✅ Step 9: Verify Strong Integrity
+# ✅ Step 9: Verify Strong Integrity
 
 Use the following app to check your integrity status:
 
@@ -95,7 +97,7 @@ For both legacy and new response formats.
 
 ---
 
-⚠️ Important Note
+[!CAUTION] ⚠️ Important Note
 
 Avoid checking Play Integrity too often.  
 Only do it when absolutely necessary. Too many checks can make Google suspicious and may cause your device to start failing integrity even if it was previously passing.
